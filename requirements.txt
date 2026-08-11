@@ -1,0 +1,6 @@
+django
+djangorestframework
+psycopg2
+djangorestframework-simplejwt
+drf-spectacular
+python-decouple
